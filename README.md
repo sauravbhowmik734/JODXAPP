@@ -420,7 +420,12 @@ Android 16 Live Updates for downloads and playback · in-app bug report with log
 
 | Version | Highlights |
 |---|---|
-| **1.70** | Latest release |
+| **1.75** | Downloaded videos now get the full action dock (like, dislike, save, ambient, music, share, download), a channel row and a More content toggle, with a small "You are now offline" note when there is no connection; Ambient light now works on downloaded and local videos |
+| **1.74** | Running downloads play from the partial file, and failed downloads resume |
+| **1.73** | Bug fixes and improvements |
+| **1.72** | Bug fixes and improvements |
+| **1.71** | Bug fixes and improvements |
+| **1.70** | General stability and polish pass |
 | **1.68** | Debug builds now behave exactly like release builds, so what testers see is what you get |
 | **1.67** | Smoother scrolling: a baseline profile precompiles the main screens, glass effects are cached, and thumbnails reuse a 256 MB disk cache |
 | **1.65** | Passkey now survives uninstalling and reinstalling, and restores every login |
@@ -825,7 +830,7 @@ All notable changes to JODX are documented here. See [Releases](https://github.c
 
 The format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
-#### [1.73] — Latest
+#### [1.75] — Latest
 
 - Current stable release. See [GitHub Releases](https://github.com/sauravbhowmik734/JODXAPP/releases/latest) for the exact APKs and notes.
 
