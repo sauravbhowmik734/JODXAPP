@@ -426,16 +426,6 @@ Android 16 Live Updates for downloads and playback · in-app bug report with log
 | **1.72** | Bug fixes and improvements |
 | **1.71** | Bug fixes and improvements |
 | **1.70** | General stability and polish pass |
-| **1.68** | Debug builds now behave exactly like release builds, so what testers see is what you get |
-| **1.67** | Smoother scrolling: a baseline profile precompiles the main screens, glass effects are cached, and thumbnails reuse a 256 MB disk cache |
-| **1.65** | Passkey now survives uninstalling and reinstalling, and restores every login |
-| **1.63** | **JODX passkey**: one fingerprint, face or screen-lock check restores your YouTube, Spotify and Discord logins |
-| **1.62** | Refresh-rate buttons (Auto, 60, 90, 120, 144) that only offer what your screen really supports |
-| **1.53** | Gyro 3D reworked to be smoother, stronger and free when the phone is still |
-| **1.52** | Swipe sideways on a video to scrub, with the target time shown in the middle |
-| **1.50** | "Are you sure?" on cancel, pause and Stop all; real progress while finishing a download |
-| **1.49** | Turbo multi-connection downloads with 0 to 5 at once, plus download cards with speed and ETA |
-| **1.48** | Watch video opens a song's real music video instantly, from the same moment |
 
 </details>
 
@@ -837,46 +827,6 @@ The format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 #### [1.70]
 
 - General stability and polish pass.
-
-#### [1.68]
-
-- Debug builds now behave exactly like release builds, so what testers see is what ships.
-
-#### [1.67]
-
-- Smoother scrolling: a baseline profile precompiles the main screens, glass effects are cached, and thumbnails reuse a 256 MB disk cache.
-
-#### [1.65]
-
-- Passkey now survives uninstalling and reinstalling, and restores every login.
-
-#### [1.63]
-
-- **JODX Passkey**: one fingerprint, face, or screen-lock check restores your YouTube, Spotify, and Discord logins.
-
-#### [1.62]
-
-- Refresh-rate buttons (Auto, 60, 90, 120, 144 Hz) that only offer what your screen actually supports.
-
-#### [1.53]
-
-- Gyro 3D reworked to be smoother, stronger, and free when the phone is still.
-
-#### [1.52]
-
-- Swipe sideways on a video to scrub, with the target time shown in the middle.
-
-#### [1.50]
-
-- Confirmation prompts on cancel/pause/Stop all downloads; real progress shown while finishing a download.
-
-#### [1.49]
-
-- Turbo multi-connection downloads (0–5 connections at once), plus download cards with live speed and ETA.
-
-#### [1.48]
-
-- "Watch video" now opens a song's real music video instantly, from the same playback position.
 
 ---
 
