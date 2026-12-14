@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="JODX - music and video player for Android" width="100%"/>
+<img src="assets/banner-v1.77.svg" alt="JODX - music and video player for Android" width="100%"/>
 
 <br/>
 
