@@ -36,7 +36,7 @@
 <text x="380" y="190" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="108" font-weight="800" letter-spacing="-3" fill="url(#ttl)">JODX</text>
 <text x="384" y="238" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#D9D5FF">Music and video player for Android, powered by YouTube.</text>
 <g font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600">
-<rect x="384" y="272" width="138" height="38" rx="19" fill="#98EB41"/><text x="453" y="297" text-anchor="middle" fill="#10260A">v1.70 Latest</text>
+<rect x="384" y="272" width="138" height="38" rx="19" fill="#98EB41"/><text x="453" y="297" text-anchor="middle" fill="#10260A">v1.75 Latest</text>
 <rect x="534" y="272" width="168" height="38" rx="19" fill="none" stroke="#7C6CFF" stroke-width="1.5"/><text x="618" y="297" text-anchor="middle" fill="#D9D5FF">Android 8.0+</text>
 <rect x="714" y="272" width="150" height="38" rx="19" fill="none" stroke="#7C6CFF" stroke-width="1.5"/><text x="789" y="297" text-anchor="middle" fill="#D9D5FF">No API key</text>
 </g>
