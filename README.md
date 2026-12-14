@@ -63,7 +63,7 @@ No ads. No API keys. No forced sign-in. If you *do* want your YouTube account, s
 >
 > | | |
 > |---|---|
-> | **Current version** | 1.76 |
+> | **Current version** | 1.77 |
 > | **Works on** | Android 8.0 and newer (built for Android 16) |
 > | **Price** | **Free, forever** — Free and open source (GPL-3.0). See [what that saves you →](#-what-jodx-saves-you) |
 > | **Account** | Optional |
