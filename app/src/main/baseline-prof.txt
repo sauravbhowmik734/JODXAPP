@@ -1,0 +1,20 @@
+# Baseline profile: tells Android to precompile the scrolling, drawing and image
+# code at install time, so the first scrolls are not interpreted (that is the
+# "atak atak"). Wildcards cover the screens, lists, cards, glass and data layers.
+HSPLcom/jodx/videomusic/ui/home/**;->**(**)**
+HSPLcom/jodx/videomusic/ui/video/**;->**(**)**
+HSPLcom/jodx/videomusic/ui/library/**;->**(**)**
+HSPLcom/jodx/videomusic/ui/search/**;->**(**)**
+HSPLcom/jodx/videomusic/ui/player/**;->**(**)**
+HSPLcom/jodx/videomusic/ui/components/**;->**(**)**
+HSPLcom/jodx/videomusic/ui/theme/**;->**(**)**
+HSPLcom/jodx/videomusic/ui/channel/**;->**(**)**
+HSPLcom/jodx/videomusic/data/**;->**(**)**
+Lcom/jodx/videomusic/ui/home/**;
+Lcom/jodx/videomusic/ui/video/**;
+Lcom/jodx/videomusic/ui/library/**;
+Lcom/jodx/videomusic/ui/search/**;
+Lcom/jodx/videomusic/ui/player/**;
+Lcom/jodx/videomusic/ui/components/**;
+Lcom/jodx/videomusic/ui/theme/**;
+Lcom/jodx/videomusic/ui/channel/**;
