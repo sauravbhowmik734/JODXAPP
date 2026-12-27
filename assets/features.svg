@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="420" viewBox="0 0 1260 420" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="JODX highlights"><g transform="translate(20,20)"><rect width="390" height="180" rx="24" fill="#15112F" stroke="#2D2670"/>
+<rect x="24" y="24" width="48" height="48" rx="16" fill="#7C6CFF" opacity="0.18"/><circle cx="48" cy="48" r="9" fill="#7C6CFF"/>
+<text x="24" y="108" font-size="22" font-weight="700" fill="#FFFFFF">Music + Video</text>
+<text x="24" y="136" font-size="15" fill="#B9B3E8">Two full players in one app.</text><text x="24" y="158" font-size="15" fill="#B9B3E8">Switch modes from Home.</text></g><g transform="translate(430,20)"><rect width="390" height="180" rx="24" fill="#15112F" stroke="#2D2670"/>
+<rect x="24" y="24" width="48" height="48" rx="16" fill="#98EB41" opacity="0.18"/><circle cx="48" cy="48" r="9" fill="#98EB41"/>
+<text x="24" y="108" font-size="22" font-weight="700" fill="#FFFFFF">Synced lyrics</text>
+<text x="24" y="136" font-size="15" fill="#B9B3E8">Word-timed lyrics from many</text><text x="24" y="158" font-size="15" fill="#B9B3E8">providers and local files.</text></g><g transform="translate(840,20)"><rect width="390" height="180" rx="24" fill="#15112F" stroke="#2D2670"/>
+<rect x="24" y="24" width="48" height="48" rx="16" fill="#FF8FB1" opacity="0.18"/><circle cx="48" cy="48" r="9" fill="#FF8FB1"/>
+<text x="24" y="108" font-size="22" font-weight="700" fill="#FFFFFF">9 player styles</text>
+<text x="24" y="136" font-size="15" fill="#B9B3E8">Classic, Editorial, Bento,</text><text x="24" y="158" font-size="15" fill="#B9B3E8">Dial, Hero and more.</text></g><g transform="translate(20,220)"><rect width="390" height="180" rx="24" fill="#15112F" stroke="#2D2670"/>
+<rect x="24" y="24" width="48" height="48" rx="16" fill="#5CC8FF" opacity="0.18"/><circle cx="48" cy="48" r="9" fill="#5CC8FF"/>
+<text x="24" y="108" font-size="22" font-weight="700" fill="#FFFFFF">Offline ready</text>
+<text x="24" y="136" font-size="15" fill="#B9B3E8">Download songs, albums</text><text x="24" y="158" font-size="15" fill="#B9B3E8">and videos to Downloads/JODX.</text></g><g transform="translate(430,220)"><rect width="390" height="180" rx="24" fill="#15112F" stroke="#2D2670"/>
+<rect x="24" y="24" width="48" height="48" rx="16" fill="#FFC857" opacity="0.18"/><circle cx="48" cy="48" r="9" fill="#FFC857"/>
+<text x="24" y="108" font-size="22" font-weight="700" fill="#FFFFFF">Material 3 Expressive</text>
+<text x="24" y="136" font-size="15" fill="#B9B3E8">28 palettes, dynamic color,</text><text x="24" y="158" font-size="15" fill="#B9B3E8">AMOLED black, 25 languages.</text></g><g transform="translate(840,220)"><rect width="390" height="180" rx="24" fill="#15112F" stroke="#2D2670"/>
+<rect x="24" y="24" width="48" height="48" rx="16" fill="#98EB41" opacity="0.18"/><circle cx="48" cy="48" r="9" fill="#98EB41"/>
+<text x="24" y="108" font-size="22" font-weight="700" fill="#FFFFFF">No account needed</text>
+<text x="24" y="136" font-size="15" fill="#B9B3E8">No API keys. Sign in only</text><text x="24" y="158" font-size="15" fill="#B9B3E8">for your YouTube feeds.</text></g></svg>
