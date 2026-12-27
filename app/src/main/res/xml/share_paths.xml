@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- What the FileProvider may hand out: the cache folder JODX writes share images to, nothing else. -->
-<paths>
-    <cache-path name="shared" path="shared/" />
-    <!-- Clips the Short camera records, handed to the uploader as a content URI. -->
-    <cache-path name="create" path="create/" />
-    <!-- The downloaded update, handed to Android's installer. -->
-    <cache-path name="updates" path="updates/" />
-</paths>
